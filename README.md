@@ -41,19 +41,19 @@ control server, so there's nothing to set up on this side beyond having the app 
 
 ## Download
 
-**[v0.2.3](https://github.com/stoatworks-labs/animATEM/releases/tag/v0.2.3)** — prebuilt for macOS, Windows and Linux. Pick your platform:
+**[v0.2.4](https://github.com/stoatworks-labs/animATEM/releases/tag/v0.2.4)** — prebuilt for macOS, Windows and Linux. Pick your platform:
 
 <details>
 <summary><b>macOS</b> — Apple Silicon, Intel</summary>
 
 | Build | Download | Size |
 | --- | --- | --- |
-| Apple Silicon · .dmg disk image | [`animATEM-0.2.3-arm64.dmg`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.3/animATEM-0.2.3-arm64.dmg) | 137 MB |
-| Intel · .dmg disk image | [`animATEM-0.2.3.dmg`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.3/animATEM-0.2.3.dmg) | 144 MB |
-| Apple Silicon · .pkg installer | [`animatem-0.2.3-macos-arm64.pkg`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.3/animatem-0.2.3-macos-arm64.pkg) | 137 MB |
-| Intel · .pkg installer | [`animatem-0.2.3-macos-x64.pkg`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.3/animatem-0.2.3-macos-x64.pkg) | 144 MB |
-| Apple Silicon · .zip archive | [`animATEM-0.2.3-arm64-mac.zip`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.3/animATEM-0.2.3-arm64-mac.zip) | 138 MB |
-| Intel · .zip archive | [`animATEM-0.2.3-mac.zip`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.3/animATEM-0.2.3-mac.zip) | 145 MB |
+| Apple Silicon · .dmg disk image | [`animATEM-0.2.4-arm64.dmg`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.4/animATEM-0.2.4-arm64.dmg) | 128 MB |
+| Intel · .dmg disk image | [`animATEM-0.2.4.dmg`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.4/animATEM-0.2.4.dmg) | 135 MB |
+| Apple Silicon · .pkg installer | [`animatem-0.2.4-macos-arm64.pkg`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.4/animatem-0.2.4-macos-arm64.pkg) | 128 MB |
+| Intel · .pkg installer | [`animatem-0.2.4-macos-x64.pkg`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.4/animatem-0.2.4-macos-x64.pkg) | 135 MB |
+| Apple Silicon · .zip archive | [`animATEM-0.2.4-arm64-mac.zip`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.4/animATEM-0.2.4-arm64-mac.zip) | 128 MB |
+| Intel · .zip archive | [`animATEM-0.2.4-mac.zip`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.4/animATEM-0.2.4-mac.zip) | 135 MB |
 
 </details>
 
@@ -62,14 +62,14 @@ control server, so there's nothing to set up on this side beyond having the app 
 
 | Build | Download | Size |
 | --- | --- | --- |
-| x64 & ARM64 · .exe installer | [`animatem-0.2.3-setup.exe`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.3/animatem-0.2.3-setup.exe) | 254 MB |
-| x64 · .exe installer | [`animatem-0.2.3-x64-setup.exe`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.3/animatem-0.2.3-x64-setup.exe) | 130 MB |
-| ARM64 · .exe installer | [`animatem-0.2.3-arm64-setup.exe`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.3/animatem-0.2.3-arm64-setup.exe) | 125 MB |
-| x64 & ARM64 · portable .exe | [`animatem-0.2.3-portable.exe`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.3/animatem-0.2.3-portable.exe) | 254 MB |
-| x64 · portable .exe | [`animatem-0.2.3-x64-portable.exe`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.3/animatem-0.2.3-x64-portable.exe) | 130 MB |
-| ARM64 · portable .exe | [`animatem-0.2.3-arm64-portable.exe`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.3/animatem-0.2.3-arm64-portable.exe) | 124 MB |
-| x64 · .zip archive | [`animATEM-0.2.3-win.zip`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.3/animATEM-0.2.3-win.zip) | 166 MB |
-| ARM64 · .zip archive | [`animATEM-0.2.3-arm64-win.zip`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.3/animATEM-0.2.3-arm64-win.zip) | 164 MB |
+| x64 & ARM64 · .exe installer | [`animatem-0.2.4-setup.exe`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.4/animatem-0.2.4-setup.exe) | 255 MB |
+| x64 · .exe installer | [`animatem-0.2.4-x64-setup.exe`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.4/animatem-0.2.4-x64-setup.exe) | 131 MB |
+| ARM64 · .exe installer | [`animatem-0.2.4-arm64-setup.exe`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.4/animatem-0.2.4-arm64-setup.exe) | 125 MB |
+| x64 & ARM64 · portable .exe | [`animatem-0.2.4-portable.exe`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.4/animatem-0.2.4-portable.exe) | 231 MB |
+| x64 · portable .exe | [`animatem-0.2.4-x64-portable.exe`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.4/animatem-0.2.4-x64-portable.exe) | 118 MB |
+| ARM64 · portable .exe | [`animatem-0.2.4-arm64-portable.exe`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.4/animatem-0.2.4-arm64-portable.exe) | 113 MB |
+| x64 · .zip archive | [`animATEM-0.2.4-win.zip`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.4/animATEM-0.2.4-win.zip) | 166 MB |
+| ARM64 · .zip archive | [`animATEM-0.2.4-arm64-win.zip`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.4/animATEM-0.2.4-arm64-win.zip) | 164 MB |
 
 </details>
 
@@ -78,12 +78,12 @@ control server, so there's nothing to set up on this side beyond having the app 
 
 | Build | Download | Size |
 | --- | --- | --- |
-| x64 · .deb package (Debian/Ubuntu) | [`animatem_0.2.3_amd64.deb`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.3/animatem_0.2.3_amd64.deb) | 106 MB |
-| ARM64 · .deb package (Debian/Ubuntu) | [`animatem_0.2.3_arm64.deb`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.3/animatem_0.2.3_arm64.deb) | 101 MB |
-| x64 · .rpm package (Fedora/RHEL) | [`animatem-0.2.3.x86_64.rpm`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.3/animatem-0.2.3.x86_64.rpm) | 94 MB |
-| ARM64 · .rpm package (Fedora/RHEL) | [`animatem-0.2.3.aarch64.rpm`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.3/animatem-0.2.3.aarch64.rpm) | 90 MB |
-| x64 · AppImage | [`animATEM-0.2.3.AppImage`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.3/animATEM-0.2.3.AppImage) | 134 MB |
-| ARM64 · AppImage | [`animATEM-0.2.3-arm64.AppImage`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.3/animATEM-0.2.3-arm64.AppImage) | 135 MB |
+| x64 · .deb package (Debian/Ubuntu) | [`animatem_0.2.4_amd64.deb`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.4/animatem_0.2.4_amd64.deb) | 108 MB |
+| ARM64 · .deb package (Debian/Ubuntu) | [`animatem_0.2.4_arm64.deb`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.4/animatem_0.2.4_arm64.deb) | 103 MB |
+| x64 · .rpm package (Fedora/RHEL) | [`animatem-0.2.4.x86_64.rpm`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.4/animatem-0.2.4.x86_64.rpm) | 96 MB |
+| ARM64 · .rpm package (Fedora/RHEL) | [`animatem-0.2.4.aarch64.rpm`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.4/animatem-0.2.4.aarch64.rpm) | 91 MB |
+| x64 · AppImage | [`animATEM-0.2.4.AppImage`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.4/animATEM-0.2.4.AppImage) | 134 MB |
+| ARM64 · AppImage | [`animATEM-0.2.4-arm64.AppImage`](https://github.com/stoatworks-labs/animATEM/releases/download/v0.2.4/animATEM-0.2.4-arm64.AppImage) | 135 MB |
 
 </details>
 
