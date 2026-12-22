@@ -1,7 +1,8 @@
 name: release
 
 # Build Electron installers for Windows, macOS and Linux (x64 + arm64).
-# No native modules, so each OS runner packages both arches from its config.
+# Each OS runner packages both arches from its config. The one native module,
+# freetype2 (through atem-connection), ships prebuilt for every platform.
 # Trigger manually (Actions > release > Run workflow) or by pushing a v* tag.
 on:
   workflow_dispatch:
@@ -41,6 +42,11 @@ jobs:
         run: npx electron-builder ${{ matrix.platform }} --publish never
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # Every platform builds two architectures on one runner, so a native addon
+      # for the wrong one packs without a word and only fails on a user's machine.
+      - name: Check native binary architectures
+        run: node scripts/check-packaged-archs.mjs dist
 
       - name: Build macOS .pkg installers
         if: runner.os == 'macOS'
