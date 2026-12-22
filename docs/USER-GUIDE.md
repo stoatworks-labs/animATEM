@@ -39,6 +39,8 @@ output. Don't put this in front of an audience on its first outing.
   workflow reads the multiview feed. With USB set to Program you get one picture and none of the
   source boxes, and nothing works as it should.
 - A network route to the switcher for control, and the USB cable for capture.
+- On macOS, **Camera and Local Network access**. The app asks for both the first time it opens. If
+  you refuse one, it reminds you at launch and offers to open the right page of System Settings.
 
 ---
 
@@ -194,6 +196,7 @@ do.
 | Symptom | Cause |
 |---|---|
 | **No source boxes in the capture, just one picture** | The switcher's USB output is set to Program. It must be **Multiview**. |
+| **No capture device listed, or the switcher never connects, on macOS** | Camera or Local Network access is off. Turn animATEM on under System Settings → Privacy & Security. |
 | **Composite is offset or the wrong scale** | Not calibrated, or calibrated at a different resolution — profiles are per-resolution. |
 | **Preview doesn't match what the switcher did** | Expected for now. The preview coordinate scale is an unverified placeholder; the *push* is exact. |
 | **A SuperSource animation stutters** | It is streamed from this machine, not run in the switcher. Network or CPU. |

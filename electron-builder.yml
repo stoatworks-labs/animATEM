@@ -11,6 +11,15 @@ files:
   - '!{tsconfig.json,tsconfig.node.json,tsconfig.web.json}'
 mac:
   category: public.app-category.video
+  # macOS shows these in its permission prompts. scripts/ and the release
+  # signer both need them: no usage string, no permission.
+  extendInfo:
+    NSCameraUsageDescription: >-
+      animATEM shows the multiview picture from the ATEM's USB output, so you
+      can drag its windows on screen. Nothing is recorded.
+    NSLocalNetworkUsageDescription: >-
+      animATEM connects to your ATEM switcher over the network to read and
+      control it.
   # Ad-hoc sign every target. Without this electron-builder skips signing
   # entirely when no Developer ID is installed, and Gatekeeper on Apple
   # Silicon then refuses the standalone arm64/x64 builds outright

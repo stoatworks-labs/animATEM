@@ -8,6 +8,8 @@ import { controlServer } from './services/controlServer'
 import type { AtemBoxLayout, AtemDveLayout, CalibrationProfile, Memory } from '../shared/protocol'
 import { collectDiagnostics, init as initDiag, say } from './diag/index.js'
 import { installElectronDiagnostics } from './diag/electron.js'
+import { localNetworkState } from './local-network'
+import { checkPermissionsAtLaunch } from './permissions'
 
 // Before anything that can fail, so a failure during startup is logged and
 // captured like any other. An Electron app is several processes, so the
@@ -86,6 +88,20 @@ app.whenReady().then(() => {
   })
 
   const mainWindow = createWindow()
+
+  mainWindow.once('show', () =>
+    checkPermissionsAtLaunch([
+      {
+        kind: 'camera',
+        why: 'Without it, animATEM cannot show the multiview from the switcher’s USB output.'
+      },
+      {
+        kind: 'local-network',
+        why: 'Without it, animATEM cannot find or control any ATEM switcher.',
+        probe: localNetworkState
+      }
+    ])
+  )
 
   atemConnection.on('status', (status) => mainWindow.webContents.send('atem:status', status))
   atemConnection.on('snapshot', (snapshot) =>
