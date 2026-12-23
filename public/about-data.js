@@ -12,7 +12,7 @@
 window.STOATWORKS_ABOUT = Object.assign({
   "name": "animATEM",
   "slug": "animatem",
-  "version": "v0.2.5",
+  "version": "v0.2.6",
   "hook": "ATEM control with DVE preview",
   "licence": "MIT",
   "guide": "https://stoatworks-labs.com/software/animatem/guide/",
